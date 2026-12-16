@@ -1,16 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Czysta matura</title>
-<meta http-equiv="refresh" content="2;url=https://czystamatura.github.io/znam-to-zadanie-probka.pdf">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Darmowa próbka: zadania z parametrem · Czysta matura</title>
+<meta name="description" content="Darmowa próbka ebooka Znam to zadanie: przepis na równanie kwadratowe z parametrem, punktacja CKE, pułapki i 6 zadań z pełnymi rozwiązaniami.">
+<meta property="og:title" content="Darmowa próbka: zadania z parametrem">
+<meta property="og:description" content="Przepis, punktacja CKE, pułapki i 6 zadań z rozwiązaniami. Otwierasz od razu w telefonie.">
+<meta property="og:image" content="https://czystamatura.github.io/img/okladka.png">
+<link rel="icon" href="../img/logo.png">
+<link rel="preload" href="../fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=3">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b741fb530da64ee1ac485eef72e8cc29"}'></script><!-- End Cloudflare Web Analytics -->
-<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;color:#16211E}a{color:#0E7C66}</style>
+<style>
+  .probka-intro .wrap { padding-block: 1.6rem 0.6rem; display: grid; gap: 0.7rem; max-width: 46rem; }
+  .probka-intro h1 { font-size: clamp(1.7rem, 1.3rem + 2vw, 2.4rem); margin: 0; }
+  .probka-intro p { margin: 0; }
+  .strony { display: grid; gap: 1rem; padding: 0.4rem 0 1.5rem; }
+  .strony .wrap { display: grid; gap: 1rem; max-width: 46rem; }
+  .strona-ksiazki { display: block; background: #fff; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .strona-ksiazki img { display: block; width: 100%; height: auto; }
+  .podpis { font-size: 0.9rem; color: var(--muted); margin: -0.4rem 0 0.4rem; }
+  .zamek .wrap { display: grid; gap: 0.9rem; max-width: 46rem; padding-block: 1rem 2rem; }
+  .zamek h2, .spis h2, .koniec-probki h2 { margin: 0; font-size: clamp(1.4rem, 1.1rem + 1.3vw, 1.9rem); }
+  .zamek .karta { background: #fff; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .zamek .karta img { display: block; width: 100%; height: auto; }
+  .zamek .rozw { position: relative; }
+  .zamek .rozw .na-wierzchu {
+    position: absolute; inset: 0; display: grid; place-content: center; gap: 0.8rem; justify-items: center;
+    padding: 1rem; text-align: center; background: rgba(247, 250, 248, 0.55);
+  }
+  .zamek .rozw .na-wierzchu p { margin: 0; font-weight: 600; color: #16211E; max-width: 22rem; }
+  .spis .wrap, .koniec-probki .wrap { display: grid; gap: 1rem; max-width: 46rem; padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); }
+  .koniec-probki ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+  .pasek {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: 0.65rem max(16px, env(safe-area-inset-right, 0px)) max(0.65rem, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -8px 24px -16px rgba(10, 40, 32, 0.35);
+  }
+  .pasek .co { display: grid; line-height: 1.2; }
+  .pasek .co strong { font-family: var(--f-display); font-size: 1.25rem; }
+  .pasek .co span { font-size: 0.85rem; color: var(--muted); }
+  .pasek .btn { width: auto; min-width: 8.5rem; min-height: 2.75rem; padding-block: 0.4rem; }
+  footer .wrap { padding-bottom: 6.5rem; }
+</style>
 </head>
 <body>
-<p>Otwieram darmową próbkę… <a href="https://czystamatura.github.io/znam-to-zadanie-probka.pdf">Kliknij, jeśli nic się nie dzieje.</a></p>
-<script>setTimeout(function(){location.replace("https://czystamatura.github.io/znam-to-zadanie-probka.pdf")},600)</script>
+
+<header class="top">
+  <div class="wrap">
+    <a class="wordmark" href="../">Czysta matura</a>
+  </div>
+</header>
+
+<main>
+<section class="probka-intro">
+  <div class="wrap">
+    <h1>Darmowa próbka: zadania z parametrem</h1>
+    <p>Fragment rozdziału 1 ebooka <em>Znam to zadanie</em>: przepis, za co CKE daje punkty, ramka „Tutaj tracisz punkty!” i 6 zadań z pełnymi rozwiązaniami. Zadanie z parametrem było na każdej maturze od 2023 roku, za 4–6 pkt.</p>
+    <p class="small">Stuknij stronę, żeby ją powiększyć. Wolisz plik? <a href="../znam-to-zadanie-probka.pdf">Pobierz próbkę jako PDF</a>.</p>
+  </div>
+</section>
+
+<section class="strony">
+  <div class="wrap">
+    <a class="strona-ksiazki" href="img/s04.webp"><img src="img/s04.webp" width="1297" height="1967" fetchpriority="high" alt="Strona rozdziału 1, Równanie kwadratowe z parametrem: kiedy to zadanie było na maturze i przepis w pięciu krokach: współczynnik przy x², delta większa od zera, warunki o znakach, warunek z treści przez wzory Viète'a, część wspólna."></a>
+    <a class="strona-ksiazki" href="img/s05.webp"><img src="img/s05.webp" width="1297" height="1931" loading="lazy" alt="Za co CKE daje punkty, ramka Tutaj tracisz punkty z najczęstszymi błędami i przykład za 5 punktów rozwiązany krok po kroku ze znaczkami +1 pkt."></a>
+    <a class="strona-ksiazki" href="img/s06.webp"><img src="img/s06.webp" width="1297" height="1951" loading="lazy" alt="Dokończenie przykładu i zadania do samodzielnego rozwiązania: dwa łatwe, dwa średnie i dwa trudne."></a>
+    <a class="strona-ksiazki" href="img/s07.webp"><img src="img/s07.webp" width="1297" height="277" loading="lazy" alt="Zadanie 6, trudne, za 6 punktów: funkcja kwadratowa z parametrem m i warunek na różnicę miejsc zerowych."></a>
+    <p class="podpis">Najpierw rozwiąż sam, dopiero potem przewiń do rozwiązań.</p>
+    <a class="strona-ksiazki" href="img/s08.webp"><img src="img/s08.webp" width="1297" height="1922" loading="lazy" alt="Rozwiązania zadań 1–4 z odpowiedziami i znaczkami +1 pkt przy każdym kroku."></a>
+    <a class="strona-ksiazki" href="img/s09.webp"><img src="img/s09.webp" width="1297" height="1104" loading="lazy" alt="Rozwiązania zadań 5 i 6 z odpowiedziami i znaczkami +1 pkt przy każdym kroku."></a>
+  </div>
+</section>
+
+<section class="zamek">
+  <div class="wrap">
+    <h2>Zadanie z pełnej wersji</h2>
+    <p>W rozdziale 1 jest 20 takich zadań. Poniżej jedno z trudnych, za 5 pkt. Spróbuj.</p>
+    <div class="karta">
+      <img src="img/z7-tresc.webp" width="1297" height="191" loading="lazy" alt="Zadanie 18, trudne, za 5 punktów: równanie (m − 3)x² − 2mx + m + 1 = 0, gdzie m ≠ 3, ma dwa różne rozwiązania rzeczywiste x₁, x₂ spełniające warunek x₁³ + x₂³ < x₁ + x₂.">
+      <div class="rozw">
+        <img src="img/z7-rozw.webp" width="1297" height="865" loading="lazy" alt="">
+        <div class="na-wierzchu">
+          <p>Rozwiązanie z punktacją i 19 kolejnych zadań z parametrem są w pełnej wersji.</p>
+          <a class="btn btn-main" href="https://buy.stripe.com/28E5kEflM2JzcWk88L0Ny00">Kup za 39 zł</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spis">
+  <div class="wrap">
+    <h2>Co jest w pełnej wersji</h2>
+    <a class="strona-ksiazki" href="img/s03.webp"><img src="img/s03.webp" width="1297" height="1404" loading="lazy" alt="Spis treści pełnej wersji, 63 strony: 1. Równanie kwadratowe z parametrem, 2. Optymalizacja z pochodną, 3. Ciągi i szereg geometryczny, 4. Prawdopodobieństwo i kombinatoryka, 5. Równania trygonometryczne, 6. Pochodna i styczna, Część B: jak to zdać, Rozwiązania."></a>
+  </div>
+</section>
+
+<section class="koniec-probki">
+  <div class="wrap">
+    <h2>Pełna wersja: 6 typów, 120 zadań</h2>
+    <ul>
+      <li>6 typów zadań, które były prawie na każdej maturze od 2023 roku, każdy z przepisem i ramką „Tutaj tracisz punkty!”.</li>
+      <li>120 nowych zadań w stylu CKE, od łatwych do trudnych, z pełnymi rozwiązaniami i punktacją przy każdym kroku.</li>
+      <li>Część B: plan powtórek do maja, kolejność zadań na egzaminie i własny arkusz z jednym zadaniem z każdego rozdziału.</li>
+    </ul>
+    <div class="price"><span class="now">39 zł</span><span class="later">mniej niż godzina korepetycji</span></div>
+    <div class="buttons">
+      <a class="btn btn-main" href="https://buy.stripe.com/28E5kEflM2JzcWk88L0Ny00">Kup za 39 zł</a>
+    </div>
+    <p class="small">Płacisz BLIK-iem albo kartą. Plik dostajesz od razu po płatności, dlatego po zakupie nie przysługuje 14 dni na odstąpienie od umowy (<a href="../regulamin.html">regulamin</a>, § 6).</p>
+  </div>
+</section>
+</main>
+
+<div class="pasek">
+  <span class="co"><strong>39 zł</strong><span>pełna wersja, 120 zadań</span></span>
+  <a class="btn btn-main" href="https://buy.stripe.com/28E5kEflM2JzcWk88L0Ny00">Kup za 39 zł</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Kontakt w sprawach technicznych i reklamacji: <a class="mail" href="mailto:czystamatura@gmail.com">czystamatura@gmail.com</a></p>
+    <p class="links"><a href="../regulamin.html">Regulamin i dane sprzedawcy</a> <a href="../polityka-prywatnosci.html">Polityka prywatności</a></p>
+    <p>Wszystkie zadania są autorskie. Ta publikacja nie jest wydawnictwem CKE ani nie jest z nią powiązana.</p>
+    <p>© 2026 Czysta matura</p>
+  </div>
+</footer>
+
 </body>
 </html>
