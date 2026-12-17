@@ -34,6 +34,12 @@
   .zamek .rozw .na-wierzchu p { margin: 0; font-weight: 600; color: #16211E; max-width: 22rem; }
   .spis .wrap, .koniec-probki .wrap { display: grid; gap: 1rem; max-width: 46rem; padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); }
   .koniec-probki ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+  .odp .wrap { display: grid; gap: 0.8rem; max-width: 46rem; padding-block: 1.5rem 1rem; border-top: 1px solid var(--line); }
+  .odp h2 { margin: 0; font-size: clamp(1.4rem, 1.1rem + 1.3vw, 1.9rem); }
+  .odp details { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 0.8rem 1rem; }
+  .odp summary { cursor: pointer; font-weight: 600; }
+  .odp details p, .odp details ol { margin: 0.6rem 0 0; }
+  .odp ol { padding-left: 1.2rem; display: grid; gap: 0.3rem; }
   .pasek {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
     display: flex; align-items: center; justify-content: space-between; gap: 1rem;
@@ -60,6 +66,7 @@
   <div class="wrap">
     <h1>Darmowa próbka: zadania z parametrem</h1>
     <p>Fragment rozdziału 1 ebooka <em>Znam to zadanie</em>: przepis, za co CKE daje punkty, ramka „Tutaj tracisz punkty!” i 6 zadań z pełnymi rozwiązaniami. Zadanie z parametrem było na każdej maturze od 2023 roku, za 4–6 pkt.</p>
+    <p class="small"><a href="#odpowiedzi">Przyszedłeś po odpowiedź do zadania z komentarza? Jest niżej.</a></p>
     <p class="small">Stuknij stronę, żeby ją powiększyć. Wolisz plik? <a href="../znam-to-zadanie-probka.pdf">Pobierz próbkę jako PDF</a>.</p>
   </div>
 </section>
@@ -73,6 +80,42 @@
     <p class="podpis">Najpierw rozwiąż sam, dopiero potem przewiń do rozwiązań.</p>
     <a class="strona-ksiazki" href="img/s08.webp"><img src="img/s08.webp" width="1297" height="1922" loading="lazy" alt="Rozwiązania zadań 1–4 z odpowiedziami i znaczkami +1 pkt przy każdym kroku."></a>
     <a class="strona-ksiazki" href="img/s09.webp"><img src="img/s09.webp" width="1297" height="1104" loading="lazy" alt="Rozwiązania zadań 5 i 6 z odpowiedziami i znaczkami +1 pkt przy każdym kroku."></a>
+  </div>
+</section>
+
+<section class="odp" id="odpowiedzi">
+  <div class="wrap">
+    <h2>Odpowiedzi do zadań z komentarzy</h2>
+    <p>Zadania „Sprawdź się” spod naszych filmów. Najpierw policz sam, potem otwórz.</p>
+    <details>
+      <summary>Optymalizacja: najmniejsza wartość f(x) = x²/(x − 1) dla x &gt; 1</summary>
+      <ol>
+        <li>Pochodna ilorazu: f′(x) = (2x(x − 1) − x²)/(x − 1)² = (x² − 2x)/(x − 1)².</li>
+        <li>f′(x) = 0 dla x = 0 albo x = 2. Do dziedziny należy tylko x = 2.</li>
+        <li>Dla 1 &lt; x &lt; 2 pochodna jest ujemna, dla x &gt; 2 dodatnia, więc w x = 2 jest minimum.</li>
+        <li>f(2) = 4/1 = 4.</li>
+      </ol>
+      <p><strong>Odpowiedź: 4.</strong></p>
+    </details>
+    <details>
+      <summary>Trygonometria: ile rozwiązań ma cos 4x = 1/2 w przedziale [0, 2π]?</summary>
+      <ol>
+        <li>4x = ±π/3 + 2kπ.</li>
+        <li>Dzielisz przez 4 wszystko, także okres: x = ±π/12 + kπ/2.</li>
+        <li>W [0, 2π]: π/12, 5π/12, 7π/12, 11π/12, 13π/12, 17π/12, 19π/12, 23π/12.</li>
+      </ol>
+      <p><strong>Odpowiedź: 8.</strong> Z okresem 2kπ zamiast kπ/2 zostałyby tylko 2.</p>
+    </details>
+    <details>
+      <summary>Parametr: x² + mx + 2m − 3 = 0, dwa różne rozwiązania i (x₁ − x₂)² ≤ 12</summary>
+      <ol>
+        <li>Δ = m² − 4(2m − 3) = m² − 8m + 12 &gt; 0, czyli m &lt; 2 albo m &gt; 6.</li>
+        <li>Z wzorów Viète’a: (x₁ − x₂)² = (x₁ + x₂)² − 4x₁x₂ = m² − 8m + 12.</li>
+        <li>m² − 8m + 12 ≤ 12, czyli m(m − 8) ≤ 0, więc m ∈ [0, 8].</li>
+        <li>Część wspólna z deltą.</li>
+      </ol>
+      <p><strong>Odpowiedź: m ∈ [0, 2) ∪ (6, 8].</strong> Bez delty wyszłoby całe [0, 8].</p>
+    </details>
   </div>
 </section>
 
