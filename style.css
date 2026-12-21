@@ -107,18 +107,18 @@ p { margin: 0; }
 .small { font-size: 0.9rem; color: var(--muted); }
 
 .kartka, .task {
-  color: #16211E; background-color: #fff; border-radius: 2px;
-  background-image: linear-gradient(#E6EFEB 1px, transparent 1px), linear-gradient(90deg, #E6EFEB 1px, transparent 1px);
-  background-size: 24px 24px;
+  color: #16211E; border: 1px solid #C9D8D2; border-radius: 2px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0 23.5H24M23.5 0V24' fill='none' stroke='%23E3ECE8'/%3E%3C/svg%3E") 0 0 / 24px 24px;
 }
-.kartka { margin: 0; padding: 1.6rem 1.5rem 1.3rem; transform: rotate(-1deg); }
-.kartka > p { font-weight: 700; font-size: 1.15rem; line-height: 1.4; }
-.kartka i, .kartka em { font-family: var(--f-display); }
-.kartka ol { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: 1rem; }
-.kartka li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: 1.15rem; line-height: 1.45; }
+.kartka { margin: 0; padding: 24px; }
+.kartka i, .task var { font-family: Cambria, Georgia, "Noto Serif", "Times New Roman", serif; font-style: italic; font-weight: 400; font-size: 1.05em; line-height: 0; }
+.kartka sup, .task sup { line-height: 0; }
+.kartka > p { font-weight: 600; font-size: 1.15rem; line-height: 24px; }
+.kartka ol { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 24px; }
+.kartka li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: 1.15rem; line-height: 24px; }
 .kartka li b { color: #0E7C66; white-space: nowrap; transform: rotate(-4deg); }
-.kartka em { font-style: normal; font-weight: 700; font-size: 2.6rem; line-height: 1.15; border-bottom: 5px solid #0E7C66; border-radius: 0 0 40% 10%; }
-.kartka figcaption { margin-top: 1.2rem; color: #45524F; font-size: 1rem; }
+.kartka em { font-style: normal; display: inline-block; font-size: 2.6rem; line-height: 44px; border-bottom: 4px solid #0E7C66; border-radius: 0 0 40% 10%; }
+.kartka figcaption { margin-top: 24px; line-height: 24px; color: #45524F; font-size: 1rem; }
 
 /* ---------- hasło ---------- */
 .claim { background: var(--accent-soft); }
@@ -153,10 +153,9 @@ section.block + section.block .wrap { border-top: 1px solid var(--line); }
   content: counter(krok); color: var(--accent); font: 700 2.4rem/1 var(--f-display);
 }
 
-.task { max-width: var(--w-text); display: grid; gap: 0.7rem; padding: 1.6rem 1.5rem; border: 1px solid var(--line); }
+.task { max-width: var(--w-text); display: grid; gap: 0.7rem; padding: 24px; }
 .task p { font-size: 1.1rem; }
 .task .task-head { font-size: 1rem; }
-.task var { font-style: italic; }
 .task details { display: grid; gap: 0.8rem; }
 .task summary {
   cursor: pointer; justify-self: start; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.4rem 1.1rem;
@@ -255,4 +254,4 @@ footer a.mail { color: var(--ink); }
   .btn { width: 100%; }
 }
 @keyframes wjazd { from { transform: translateY(100%); } to { transform: none; } }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } .kartka { transform: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
