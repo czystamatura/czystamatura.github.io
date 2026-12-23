@@ -88,6 +88,16 @@
     <h2>Odpowiedzi do zadań z komentarzy</h2>
     <p>Zadania „Sprawdź się” spod naszych filmów. Najpierw policz sam, potem otwórz.</p>
     <details>
+      <summary>Prawdopodobieństwo: test ma 4 pytania ABCD, strzelasz wszystkie. Szansa na co najmniej 2 trafienia?</summary>
+      <ol>
+        <li>Zdarzenie przeciwne: trafiasz 0 albo 1 pytanie.</li>
+        <li>Zero trafień: (3/4)⁴ = 81/256.</li>
+        <li>Jedno trafienie: 4 · (1/4) · (3/4)³ = 108/256. Mnożysz przez 4, bo trafione może być każde z 4 pytań.</li>
+        <li>1 − (81 + 108)/256 = 67/256.</li>
+      </ol>
+      <p><strong>Odpowiedź: 67/256, czyli ok. 26%.</strong></p>
+    </details>
+    <details>
       <summary>Optymalizacja: najmniejsza wartość f(x) = x²/(x − 1) dla x &gt; 1</summary>
       <ol>
         <li>Pochodna ilorazu: f′(x) = (2x(x − 1) − x²)/(x − 1)² = (x² − 2x)/(x − 1)².</li>
