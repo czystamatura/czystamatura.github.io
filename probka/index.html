@@ -3,92 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Darmowa próbka: zadania z parametrem · Czysta matura</title>
-<meta name="description" content="Darmowa próbka ebooka Znam to zadanie: przepis na równanie kwadratowe z parametrem, punktacja CKE, pułapki i 6 zadań z pełnymi rozwiązaniami.">
-<meta property="og:title" content="Darmowa próbka: zadania z parametrem">
-<meta property="og:description" content="Przepis, punktacja CKE, pułapki i 6 zadań z rozwiązaniami. Otwierasz od razu w telefonie.">
+<title>Darmowa próbka: 6 zadań z parametrem · Czysta matura</title>
+<meta name="description" content="Darmowa próbka ebooka Znam to zadanie: przepis na równanie kwadratowe z parametrem i 6 zadań z rozwiązaniami i punktacją za każdy krok.">
+<meta property="og:title" content="Darmowa próbka: 6 zadań z parametrem">
+<meta property="og:description" content="Rozwiązania krok po kroku i punktacja za każdy krok. Otwierasz od razu w telefonie.">
 <meta property="og:image" content="https://czystamatura.github.io/img/okladka.png">
 <link rel="icon" href="../img/logo.png">
 <link rel="preload" href="../fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=5">
+<link rel="preload" href="../fonts/libertinus-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../start.css?v=3">
+<link rel="stylesheet" href="probka.css?v=1">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b741fb530da64ee1ac485eef72e8cc29"}'></script><!-- End Cloudflare Web Analytics -->
-<style>
-  .probka-intro .wrap { padding-block: 1.8rem; display: grid; gap: 0.7rem; max-width: 46rem; }
-  .probka-intro h1 { font-size: clamp(1.7rem, 1.3rem + 2vw, 2.4rem); margin: 0; }
-  .probka-intro p { margin: 0; }
-  .strony { display: grid; gap: 1rem; padding: 1.5rem 0; }
-  .strony .wrap { display: grid; gap: 1rem; max-width: 46rem; }
-  .strona-ksiazki { display: block; background: #fff; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-  .strona-ksiazki img { display: block; width: 100%; height: auto; }
-  .podpis { font-size: 0.9rem; color: var(--muted); margin: -0.4rem 0 0.4rem; }
-  .zamek .wrap { display: grid; gap: 0.9rem; max-width: 46rem; padding-block: 1rem 2rem; }
-  .zamek h2, .spis h2, .koniec-probki h2 { margin: 0; font-size: clamp(1.4rem, 1.1rem + 1.3vw, 1.9rem); }
-  .zamek .karta { background: #fff; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-  .zamek .karta img { display: block; width: 100%; height: auto; }
-  .zamek .rozw { position: relative; }
-  .zamek .rozw .na-wierzchu {
-    position: absolute; inset: 0; display: grid; place-content: center; gap: 0.8rem; justify-items: center;
-    padding: 1rem; text-align: center; background: rgba(247, 250, 248, 0.55);
-  }
-  .zamek .rozw .na-wierzchu p { margin: 0; font-weight: 600; color: #16211E; max-width: 22rem; }
-  .spis .wrap, .koniec-probki .wrap { display: grid; gap: 1rem; max-width: 46rem; padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); }
-  .koniec-probki ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
-  .odp .wrap { display: grid; gap: 0.8rem; max-width: 46rem; padding-block: 1.5rem 1rem; border-top: 1px solid var(--line); }
-  .odp h2 { margin: 0; font-size: clamp(1.4rem, 1.1rem + 1.3vw, 1.9rem); }
-  .odp details { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 0.8rem 1rem; }
-  .odp summary { cursor: pointer; font-weight: 600; }
-  .odp details p, .odp details ol { margin: 0.6rem 0 0; }
-  .odp ol { padding-left: 1.2rem; display: grid; gap: 0.3rem; }
-  .pasek {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
-    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-    padding: 0.65rem max(16px, env(safe-area-inset-right, 0px)) max(0.65rem, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
-    background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -8px 24px -16px rgba(10, 40, 32, 0.35);
-  }
-  .pasek .co { display: grid; line-height: 1.2; }
-  .pasek .co strong { font-family: var(--f-display); font-size: 1.25rem; }
-  .pasek .co span { font-size: 0.85rem; color: var(--muted); }
-  .pasek .btn { width: auto; min-width: 8.5rem; min-height: 2.75rem; padding-block: 0.4rem; }
-  footer .wrap { padding-bottom: 6.5rem; }
-</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-
+<body class="w2">
 <header class="top">
-  <div class="wrap">
-    <a class="wordmark" href="../">Czysta matura</a>
-  </div>
+<a href="../">Czysta matura</a>
+<a class="b" href="../kup/">Kup za 39 zł</a>
 </header>
-
 <main>
-<section class="probka-intro">
-  <div class="wrap">
-    <h1>Darmowa próbka: zadania z parametrem</h1>
-    <p>Fragment rozdziału 1 ebooka <em>Znam to zadanie</em>: przepis, za co CKE daje punkty, ramka „Tutaj tracisz punkty!” i 6 zadań z pełnymi rozwiązaniami. Zadanie z parametrem było na każdej maturze od 2023 roku, za 4–6 pkt.</p>
-    <p class="small"><a href="#odpowiedzi">Przyszedłeś po odpowiedź do zadania z komentarza? Jest niżej.</a></p>
-    <p class="small">Stuknij stronę, żeby ją powiększyć. Wolisz plik? <a href="../znam-to-zadanie-probka.pdf">Pobierz próbkę jako PDF</a>.</p>
-  </div>
+<section class="pocz"><div>
+<h1>6 zadań z&nbsp;parametrem za darmo</h1>
+<p><a href="#odpowiedzi">Szukasz odpowiedzi z komentarzy?</a></p>
+</div></section>
+<section class="zadania" id="zadania" aria-label="Zadania">
+<nav class="num" aria-label="Numer zadania" hidden></nav>
+<article class="zd" id="zadanie-1" data-nr="1">
+<div class="pole"><p class="duzy" aria-hidden="true">1</p><div><h3 class="ukr">Zadanie 1</h3><p class="sz">Łatwe, 3 pkt</p><p class="pol">Wyznacz wszystkie wartości parametru <span class="nb"><i>m</i></span>, dla których równanie</p><p class="eq" style="--w:7.95"><span><span class="nb">(<i>m</i> + 1)<i>x</i><sup>2</sup> − 4<i>x</i> + 1 = 0</span></span></p><p class="pol">ma dokładnie jedno rozwiązanie rzeczywiste.</p></div></div>
+<div class="rozw"><ol class="kroki"><li class="krok"><div><h4>Przypadek liniowy</h4><p class="rach"><span><span class="nb"><i>m</i> = −1</span></span><span><span class="nb">−4<i>x</i> + 1 = 0</span></span></p><p class="wni">Jedno rozwiązanie: <span class="nb"><i>x</i> = <span class="ul"><span>1</span><span>4</span></span></span>. Pasuje.</p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Przypadek kwadratowy</h4><p class="rach"><span><span class="nb">Δ = 16 − 4(<i>m</i> + 1) = 12 − 4<i>m</i></span></span><span><span class="nb">12 − 4<i>m</i> = 0</span></span></p><p class="wni">Dla <span class="nb"><i>m</i> ≠ −1</span> jedno rozwiązanie jest wtedy, gdy <span class="nb">Δ = 0</span>, czyli <span class="nb"><i>m</i> = 3</span>.</p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Sprawdzenie i odpowiedź</h4><p class="rach"><span><span class="nb">4<i>x</i><sup>2</sup> − 4<i>x</i> + 1 = (2<i>x</i> − 1)<sup>2</sup> = 0</span></span></p><p class="wni">Dla <span class="nb"><i>m</i> = 3</span> jedno rozwiązanie: <span class="nb"><i>x</i> = <span class="ul"><span>1</span><span>2</span></span></span>. Łączymy oba przypadki.</p></div><b>+1 pkt</b></li></ol><div class="odpow"><p class="sz">Odpowiedź</p><p class="wynik"><span class="nb"><i>m</i> ∈ {−1, 3}</span></p></div></div>
+</article><article class="zd" id="zadanie-2" data-nr="2">
+<div class="pole"><p class="duzy" aria-hidden="true">2</p><div><h3 class="ukr">Zadanie 2</h3><p class="sz">Łatwe, 3 pkt</p><p class="pol">Wyznacz wszystkie wartości parametru <span class="nb"><i>m</i></span>, dla których równanie</p><p class="eq" style="--w:9.13"><span><span class="nb"><i>x</i><sup>2</sup> − (<i>m</i> + 3)<i>x</i> + <i>m</i> + 6 = 0</span></span></p><p class="pol">ma dwa różne rozwiązania rzeczywiste dodatnie.</p></div></div>
+<div class="rozw"><ol class="kroki"><li class="krok"><div><h4>Delta</h4><p class="rach"><span><span class="nb">Δ = (<i>m</i> + 3)<sup>2</sup> − 4(<i>m</i> + 6)</span></span><span><span class="nb">Δ = (<i>m</i> + 5)(<i>m</i> − 3) &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> ∈ (−∞, −5) ∪ (3, ∞)</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Oba rozwiązania dodatnie</h4><p class="rach"><span><span class="nb"><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub> = <i>m</i> + 3 &gt; 0</span></span><span><span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> = <i>m</i> + 6 &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> &gt; −3</span> oraz <span class="nb"><i>m</i> &gt; −6</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Część wspólna</h4><p class="wni"><span class="nb"><i>m</i> &gt; 3</span></p></div><b>+1 pkt</b></li></ol><div class="odpow"><p class="sz">Odpowiedź</p><p class="wynik"><span class="nb"><i>m</i> ∈ (3, ∞)</span></p></div></div>
+</article><article class="zd" id="zadanie-3" data-nr="3">
+<div class="pole"><p class="duzy" aria-hidden="true">3</p><div><h3 class="ukr">Zadanie 3</h3><p class="sz">Średnie, 4 pkt</p><p class="pol">Wyznacz wszystkie wartości parametru <span class="nb"><i>m</i></span>, dla których równanie</p><p class="eq" style="--w:9.13"><span><span class="nb"><i>x</i><sup>2</sup> + (<i>m</i> − 1)<i>x</i> + <i>m</i> − 3 = 0</span></span></p><p class="pol">ma dwa różne rozwiązania rzeczywiste <span class="nb"><i>x</i><sub>1</sub></span>, <span class="nb"><i>x</i><sub>2</sub></span> spełniające warunek <span class="nb"><i>x</i><sub>1</sub><sup>2</sup> + <i>x</i><sub>2</sub><sup>2</sup> ≤ 7</span>.</p></div></div>
+<div class="rozw"><ol class="kroki"><li class="krok"><div><h4>Delta</h4><p class="rach"><span><span class="nb">Δ = (<i>m</i> − 1)<sup>2</sup> − 4(<i>m</i> − 3)</span></span><span><span class="nb">Δ = <i>m</i><sup>2</sup> − 6<i>m</i> + 13</span></span></p><p class="wni">Wyróżnik tego trójmianu to <span class="nb">36 − 52 &lt; 0</span>, więc <span class="nb">Δ &gt; 0</span> dla każdego <span class="nb"><i>m</i></span>.</p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Wzory Viète’a</h4><p class="rach"><span><span class="nb"><i>x</i><sub>1</sub><sup>2</sup> + <i>x</i><sub>2</sub><sup>2</sup> = (<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>2</sup> − 2<i>x</i><sub>1</sub><i>x</i><sub>2</sub></span></span><span><span class="nb">= (1 − <i>m</i>)<sup>2</sup> − 2(<i>m</i> − 3)</span></span><span><span class="nb">= <i>m</i><sup>2</sup> − 4<i>m</i> + 7</span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Nierówność z samym <span class="nb"><i>m</i></span></h4><p class="rach"><span><span class="nb"><i>m</i><sup>2</sup> − 4<i>m</i> + 7 ≤ 7</span></span><span><span class="nb"><i>m</i>(<i>m</i> − 4) ≤ 0</span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Rozwiązanie nierówności</h4><p class="wni"><span class="nb"><i>m</i> ∈ ⟨0, 4⟩</span></p></div><b>+1 pkt</b></li></ol><div class="odpow"><p class="sz">Odpowiedź</p><p class="wynik"><span class="nb"><i>m</i> ∈ ⟨0, 4⟩</span></p></div></div>
+</article><article class="zd" id="zadanie-4" data-nr="4">
+<div class="pole"><p class="duzy" aria-hidden="true">4</p><div><h3 class="ukr">Zadanie 4</h3><p class="sz">Średnie, 4 pkt</p><p class="pol">Wyznacz wszystkie wartości parametru <span class="nb"><i>m</i></span>, dla których równanie</p><p class="eq" style="--w:7.82"><span><span class="nb"><i>x</i><sup>2</sup> − (<i>m</i> + 1)<i>x</i> + <i>m</i> = 0</span></span></p><p class="pol">ma dwa różne rozwiązania rzeczywiste <span class="nb"><i>x</i><sub>1</sub></span>, <span class="nb"><i>x</i><sub>2</sub></span> spełniające warunek <span class="nb"><i>x</i><sub>1</sub><sup>3</sup> + <i>x</i><sub>2</sub><sup>3</sup> &gt; 2</span>.</p></div></div>
+<div class="rozw"><ol class="kroki"><li class="krok"><div><h4>Delta</h4><p class="rach"><span><span class="nb">Δ = (<i>m</i> + 1)<sup>2</sup> − 4<i>m</i></span></span><span><span class="nb">Δ = (<i>m</i> − 1)<sup>2</sup> &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> ≠ 1</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Wzory Viète’a</h4><p class="rach"><span><span class="nb"><i>x</i><sub>1</sub><sup>3</sup> + <i>x</i><sub>2</sub><sup>3</sup></span> <span class="nb">= (<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>3</sup> − 3<i>x</i><sub>1</sub><i>x</i><sub>2</sub>(<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)</span></span><span><span class="nb">= (<i>m</i> + 1)<sup>3</sup> − 3<i>m</i>(<i>m</i> + 1)</span></span><span><span class="nb">= <i>m</i><sup>3</sup> + 1</span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Nierówność z samym <span class="nb"><i>m</i></span></h4><p class="rach"><span><span class="nb"><i>m</i><sup>3</sup> + 1 &gt; 2</span></span><span><span class="nb"><i>m</i><sup>3</sup> &gt; 1</span></span></p><p class="wni"><span class="nb"><i>m</i> &gt; 1</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Część wspólna</h4><p class="wni"><span class="nb"><i>m</i> ≠ 1</span> i <span class="nb"><i>m</i> &gt; 1</span>, czyli <span class="nb"><i>m</i> &gt; 1</span></p></div><b>+1 pkt</b></li></ol><div class="odpow"><p class="sz">Odpowiedź</p><p class="wynik"><span class="nb"><i>m</i> ∈ (1, ∞)</span></p><p class="uwaga m">Sprawdzenie: <span class="nb">Δ</span> jest kwadratem, więc pierwiastki są „ładne”: <span class="nb"><i>x</i> = 1</span> i <span class="nb"><i>x</i> = <i>m</i></span>. Wtedy <span class="nb">1 + <i>m</i><sup>3</sup> &gt; 2</span>, czyli to samo.</p></div></div>
+</article><article class="zd" id="zadanie-5" data-nr="5">
+<div class="pole"><p class="duzy" aria-hidden="true">5</p><div><h3 class="ukr">Zadanie 5</h3><p class="sz">Trudne, 5 pkt</p><p class="pol">Wyznacz wszystkie wartości parametru <span class="nb"><i>m</i></span>, dla których równanie</p><p class="eq" style="--w:7.73"><span><span class="nb"><i>x</i><sup>2</sup> − 2<i>m</i><i>x</i> + <i>m</i> + 2 = 0</span></span></p><p class="pol">ma dwa różne rozwiązania rzeczywiste, z których każde jest większe od <span class="nb">1</span>.</p></div></div>
+<div class="rozw"><ol class="kroki"><li class="krok"><div><h4>Delta</h4><p class="rach"><span><span class="nb">Δ = 4<i>m</i><sup>2</sup> − 4(<i>m</i> + 2)</span></span><span><span class="nb">Δ = 4(<i>m</i> − 2)(<i>m</i> + 1) &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> ∈ (−∞, −1) ∪ (2, ∞)</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Oba większe od 1: suma</h4><p class="rach"><span><span class="nb">(<i>x</i><sub>1</sub> − 1) + (<i>x</i><sub>2</sub> − 1) &gt; 0</span></span><span><span class="nb">2<i>m</i> − 2 &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> &gt; 1</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Oba większe od 1: iloczyn</h4><p class="rach"><span><span class="nb">(<i>x</i><sub>1</sub> − 1)(<i>x</i><sub>2</sub> − 1) &gt; 0</span></span><span><span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> − (<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>) + 1 &gt; 0</span></span><span><span class="nb"><i>m</i> + 2 − 2<i>m</i> + 1 = 3 − <i>m</i> &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> &lt; 3</span></p></div><b>+2 pkt</b></li><li class="krok"><div><h4>Część wspólna</h4><p class="wni"><span class="nb"><i>m</i> ∈ (2, 3)</span></p></div><b>+1 pkt</b></li></ol><div class="odpow"><p class="sz">Odpowiedź</p><p class="wynik"><span class="nb"><i>m</i> ∈ (2, 3)</span></p><p class="uwaga m">Uwaga: warunki <span class="nb"><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub> &gt; 2</span> i <span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> &gt; 1</span> nie wystarczą. Liczby <span class="nb">0,5</span> i <span class="nb">10</span> je spełniają, a <span class="nb">0,5 &lt; 1</span>.</p></div></div>
+</article><article class="zd" id="zadanie-6" data-nr="6">
+<div class="pole"><p class="duzy" aria-hidden="true">6</p><div><h3 class="ukr">Zadanie 6</h3><p class="sz">Trudne, 6 pkt</p><p class="pol">Funkcja <span class="nb"><i class="f">f</i></span> jest określona wzorem</p><p class="eq" style="--w:13.35"><span><span class="nb"><span class="nb"><i class="f">f</i>(<i>x</i>) = (<i>m</i> − 1)<i>x</i><sup>2</sup></span></span> <span class="nb"><span class="nb">− 2(<i>m</i> + 1)<i>x</i> + <i>m</i> + 5</span></span></span></p><p class="pol">dla każdej liczby rzeczywistej <span class="nb"><i>x</i></span>, gdzie <span class="nb"><i>m</i> ≠ 1</span>. Wyznacz wszystkie wartości parametru <span class="nb"><i>m</i></span>, dla których funkcja <span class="nb"><i class="f">f</i></span> ma dwa różne miejsca zerowe <span class="nb"><i>x</i><sub>1</sub></span>, <span class="nb"><i>x</i><sub>2</sub></span> tego samego znaku, spełniające warunek <span class="nb">(<i>x</i><sub>1</sub> − <i>x</i><sub>2</sub>)<sup>2</sup> ≤ 8</span>.</p></div></div>
+<div class="rozw"><ol class="kroki"><li class="krok"><div><h4>Delta</h4><p class="rach"><span><span class="nb">Δ = 4(<i>m</i> + 1)<sup>2</sup> − 4(<i>m</i> − 1)(<i>m</i> + 5)</span></span><span><span class="nb">Δ = 24 − 8<i>m</i> &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> &lt; 3</span>, a z treści <span class="nb"><i>m</i> ≠ 1</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Ten sam znak</h4><p class="rach"><span><span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> = <span class="ul"><span><i>m</i> + 5</span><span><i>m</i> − 1</span></span> &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> ∈ (−∞, −5) ∪ (1, ∞)</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Wzory Viète’a</h4><p class="rach"><span><span class="nb">(<i>x</i><sub>1</sub> − <i>x</i><sub>2</sub>)<sup>2</sup> = (<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>2</sup> − 4<i>x</i><sub>1</sub><i>x</i><sub>2</sub></span></span><span><span class="nb">= <span class="ul"><span>Δ</span><span><i>a</i><sup>2</sup></span></span> = <span class="ul"><span>24 − 8<i>m</i></span><span>(<i>m</i> − 1)<sup>2</sup></span></span></span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Nierówność z samym <span class="nb"><i>m</i></span></h4><p class="rach"><span><span class="nb"><span class="ul"><span>24 − 8<i>m</i></span><span>(<i>m</i> − 1)<sup>2</sup></span></span> ≤ 8</span></span><span><span class="nb">24 − 8<i>m</i> ≤ 8(<i>m</i> − 1)<sup>2</sup></span></span><span><span class="nb"><i>m</i><sup>2</sup> − <i>m</i> − 2 ≥ 0</span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Rozwiązanie nierówności</h4><p class="rach"><span><span class="nb">(<i>m</i> − 2)(<i>m</i> + 1) ≥ 0</span></span></p><p class="wni"><span class="nb"><i>m</i> ∈ (−∞, −1⟩ ∪ ⟨2, ∞)</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Część wspólna</h4><p class="rach"><span><span class="nb"><i>m</i> &lt; 3</span> i <span class="nb"><i>m</i> ≠ 1</span></span><span><span class="nb"><i>m</i> ∈ (−∞, −5) ∪ (1, ∞)</span></span><span><span class="nb"><i>m</i> ∈ (−∞, −1⟩ ∪ ⟨2, ∞)</span></span></p><p class="wni">Zostaje to, co należy do wszystkich trzech.</p></div><b>+1 pkt</b></li></ol><div class="odpow"><p class="sz">Odpowiedź</p><p class="wynik"><span class="nb"><i>m</i> ∈ (−∞, −5) ∪ ⟨2, 3)</span></p></div></div>
+</article>
 </section>
-
-<section class="strony">
-  <div class="wrap">
-    <a class="strona-ksiazki" href="img/s04.webp"><img src="img/s04.webp" width="1297" height="1967" fetchpriority="high" alt="Strona rozdziału 1, Równanie kwadratowe z parametrem: kiedy to zadanie było na maturze i przepis w pięciu krokach: współczynnik przy x², delta większa od zera, warunki o znakach, warunek z treści przez wzory Viète'a, część wspólna."></a>
-    <a class="strona-ksiazki" href="img/s05.webp"><img src="img/s05.webp" width="1297" height="1931" loading="lazy" alt="Za co CKE daje punkty, ramka Tutaj tracisz punkty z najczęstszymi błędami i przykład za 5 punktów rozwiązany krok po kroku ze znaczkami +1 pkt."></a>
-    <a class="strona-ksiazki" href="img/s06.webp"><img src="img/s06.webp" width="1297" height="1951" loading="lazy" alt="Dokończenie przykładu i zadania do samodzielnego rozwiązania: dwa łatwe, dwa średnie i dwa trudne."></a>
-    <a class="strona-ksiazki" href="img/s07.webp"><img src="img/s07.webp" width="1297" height="277" loading="lazy" alt="Zadanie 6, trudne, za 6 punktów: funkcja kwadratowa z parametrem m i warunek na różnicę miejsc zerowych."></a>
-    <p class="podpis">Najpierw rozwiąż sam, dopiero potem przewiń do rozwiązań.</p>
-    <a class="strona-ksiazki" href="img/s08.webp"><img src="img/s08.webp" width="1297" height="1922" loading="lazy" alt="Rozwiązania zadań 1–4 z odpowiedziami i znaczkami +1 pkt przy każdym kroku."></a>
-    <a class="strona-ksiazki" href="img/s09.webp"><img src="img/s09.webp" width="1297" height="1104" loading="lazy" alt="Rozwiązania zadań 5 i 6 z odpowiedziami i znaczkami +1 pkt przy każdym kroku."></a>
-  </div>
+<div class="dol">
+<section class="blok" id="przepis">
+<h2>Gdy nie wiesz, jak zacząć</h2>
+<div class="faq">
+<details><summary><span>Przepis w 5 krokach</span></summary><div class="wn"><ol class="prze"><li><h3>Współczynnik przy <span class="nb"><i>x</i><sup>2</sup></span></h3><p>Jeśli zależy od <span class="nb"><i>m</i></span>, zapisz <span class="nb"><i>a</i> ≠ 0</span>. Gdy <span class="nb"><i>a</i> = 0</span>, równanie jest liniowe i ma co najwyżej jedno rozwiązanie, więc nie spełnia warunku o dwóch rozwiązaniach.</p></li><li><h3><span class="nb">Δ &gt; 0</span></h3><p>„Dwa różne rozwiązania” to zawsze <span class="nb">Δ &gt; 0</span>, nigdy <span class="nb">Δ ≥ 0</span>.</p></li><li><h3>Warunki o znakach, jeśli są w treści</h3><dl class="tab"><div><dt>oba dodatnie</dt><dd><span class="nb"><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub> &gt; 0</span> i <span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> &gt; 0</span></dd></div><div><dt>oba ujemne</dt><dd><span class="nb"><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub> &lt; 0</span> i <span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> &gt; 0</span></dd></div><div><dt>tego samego znaku</dt><dd><span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> &gt; 0</span></dd></div><div><dt>różnych znaków</dt><dd><span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> &lt; 0</span></dd></div><div><dt>oba większe od <span class="nb"><i>k</i></span></dt><dd><span class="nb">(<i>x</i><sub>1</sub> − <i>k</i>) + (<i>x</i><sub>2</sub> − <i>k</i>) &gt; 0</span> i <span class="nb">(<i>x</i><sub>1</sub> − <i>k</i>)(<i>x</i><sub>2</sub> − <i>k</i>) &gt; 0</span></dd></div><div><dt>jedno większe od <span class="nb"><i>k</i></span>, drugie mniejsze</dt><dd><span class="nb">(<i>x</i><sub>1</sub> − <i>k</i>)(<i>x</i><sub>2</sub> − <i>k</i>) &lt; 0</span></dd></div></dl></li><li><h3>Warunek z treści przez wzory Viète’a</h3><p>Przekształć warunek tak, żeby były w nim tylko <span class="nb"><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub> = −<span class="ul"><span><i>b</i></span><span><i>a</i></span></span></span> i <span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> = <span class="ul"><span><i>c</i></span><span><i>a</i></span></span></span>. Potem podstaw i rozwiąż nierówność z <span class="nb"><i>m</i></span>.</p><dl class="tab"><div><dt><span class="nb"><i>x</i><sub>1</sub><sup>2</sup> + <i>x</i><sub>2</sub><sup>2</sup></span></dt><dd><span class="nb">(<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>2</sup> − 2<i>x</i><sub>1</sub><i>x</i><sub>2</sub></span></dd></div><div><dt><span class="nb"><i>x</i><sub>1</sub><sup>3</sup> + <i>x</i><sub>2</sub><sup>3</sup></span></dt><dd><span class="nb">(<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>3</sup> − 3<i>x</i><sub>1</sub><i>x</i><sub>2</sub>(<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)</span></dd></div><div><dt><span class="nb"><span class="ul"><span>1</span><span><i>x</i><sub>1</sub></span></span> + <span class="ul"><span>1</span><span><i>x</i><sub>2</sub></span></span></span></dt><dd><span class="nb"><span class="ul"><span><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub></span><span><i>x</i><sub>1</sub><i>x</i><sub>2</sub></span></span></span></dd></div><div><dt><span class="nb"><span class="ul"><span>1</span><span><i>x</i><sub>1</sub><sup>2</sup></span></span> + <span class="ul"><span>1</span><span><i>x</i><sub>2</sub><sup>2</sup></span></span></span></dt><dd><span class="nb"><span class="ul"><span>(<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>2</sup> − 2<i>x</i><sub>1</sub><i>x</i><sub>2</sub></span><span>(<i>x</i><sub>1</sub><i>x</i><sub>2</sub>)<sup>2</sup></span></span></span></dd></div><div><dt><span class="nb">(<i>x</i><sub>1</sub> − <i>x</i><sub>2</sub>)<sup>2</sup></span></dt><dd><span class="nb">(<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>2</sup> − 4<i>x</i><sub>1</sub><i>x</i><sub>2</sub></span></dd></div><div><dt><span class="nb"><i>x</i><sub>1</sub><sup>4</sup> + <i>x</i><sub>2</sub><sup>4</sup></span></dt><dd>((<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>2</sup> − 2<i>x</i><sub>1</sub><i>x</i><sub>2</sub>)<sup>2</sup> − 2(<i>x</i><sub>1</sub><i>x</i><sub>2</sub>)<sup>2</sup></dd></div></dl></li><li><h3>Część wspólna</h3><p>Narysuj wszystkie zbiory na jednej osi i wypisz to, co należy do każdego z nich. Zapisz odpowiedź zdaniem.</p></li></ol></div></details>
+<details><summary><span>Tutaj tracisz punkty!</span></summary><div class="wn"><ul class="pul"><li><strong>Pominięte <span class="nb"><i>a</i> ≠ 0</span></strong>, gdy przy <span class="nb"><i>x</i><sup>2</sup></span> stoi <span class="nb"><i>m</i></span>.</li><li><strong><span class="nb">Δ ≥ 0</span> zamiast <span class="nb">Δ &gt; 0</span>.</strong> CKE daje za ten etap 0 pkt.</li><li><strong>Zgubiony minus w <span class="nb"><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub> = −<span class="ul"><span><i>b</i></span><span><i>a</i></span></span></span>.</strong> Wtedy maksymalnie 2 pkt za warunek z treści i 0 za część wspólną.</li><li><strong>Mnożenie nierówności przez wyrażenie z <span class="nb"><i>m</i></span> bez sprawdzenia znaku.</strong> Mnóż przez kwadrat, np. <span class="nb">(<i>m</i> − 3)<sup>2</sup></span>.</li><li><strong>Brak części wspólnej na końcu.</strong></li></ul></div></details>
+<details><summary><span>Rozwiązany przykład</span></summary><div class="wn"><p class="trp">Wyznacz wszystkie wartości parametru <span class="nb"><i>m</i></span>, dla których równanie <span class="nb">(<i>m</i> + 2)<i>x</i><sup>2</sup> − 2<i>m</i><i>x</i> + <i>m</i> − 1 = 0</span> ma dwa różne rozwiązania rzeczywiste <span class="nb"><i>x</i><sub>1</sub></span>, <span class="nb"><i>x</i><sub>2</sub></span> spełniające warunek <span class="nb"><i>x</i><sub>1</sub><sup>2</sup> + <i>x</i><sub>2</sub><sup>2</sup> &lt; 2</span>.</p><ol class="kroki"><li class="krok"><div><h4>Współczynnik przy <span class="nb"><i>x</i><sup>2</sup></span> i delta</h4><p class="rach"><span><span class="nb"><i>m</i> + 2 ≠ 0</span></span><span><span class="nb">Δ = 4<i>m</i><sup>2</sup> − 4(<i>m</i> + 2)(<i>m</i> − 1)</span></span><span><span class="nb">Δ = −4<i>m</i> + 8 &gt; 0</span></span></p><p class="wni"><span class="nb"><i>m</i> ≠ −2</span> oraz <span class="nb"><i>m</i> &lt; 2</span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Wzory Viète’a</h4><p class="rach"><span><span class="nb"><i>x</i><sub>1</sub><sup>2</sup> + <i>x</i><sub>2</sub><sup>2</sup> = (<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)<sup>2</sup> − 2<i>x</i><sub>1</sub><i>x</i><sub>2</sub></span></span><span><span class="nb"><i>x</i><sub>1</sub> + <i>x</i><sub>2</sub> = <span class="ul"><span>2<i>m</i></span><span><i>m</i> + 2</span></span></span></span><span><span class="nb"><i>x</i><sub>1</sub><i>x</i><sub>2</sub> = <span class="ul"><span><i>m</i> − 1</span><span><i>m</i> + 2</span></span></span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Nierówność z samym <span class="nb"><i>m</i></span></h4><p class="rach"><span><span class="nb"><span class="ul"><span>4<i>m</i><sup>2</sup></span><span>(<i>m</i> + 2)<sup>2</sup></span></span> − <span class="ul"><span>2(<i>m</i> − 1)</span><span><i>m</i> + 2</span></span> &lt; 2</span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Rozwiązanie nierówności</h4><p class="rach"><span><span class="nb">4<i>m</i><sup>2</sup> − 2(<i>m</i> − 1)(<i>m</i> + 2) &lt; 2(<i>m</i> + 2)<sup>2</sup></span></span><span><span class="nb">−10<i>m</i> &lt; 4</span></span></p><p class="wni">Mnożymy przez <span class="nb">(<i>m</i> + 2)<sup>2</sup></span>. To liczba dodatnia, więc znak się nie zmienia. <span class="nb"><i>m</i> &gt; −<span class="ul"><span>2</span><span>5</span></span></span></p></div><b>+1 pkt</b></li><li class="krok"><div><h4>Część wspólna</h4><p class="wni"><span class="nb"><i>m</i> ≠ −2</span>, <span class="nb"><i>m</i> &lt; 2</span> i <span class="nb"><i>m</i> &gt; −<span class="ul"><span>2</span><span>5</span></span></span></p></div><b>+1 pkt</b></li></ol><div class="odpow"><p class="sz">Odpowiedź</p><p class="wynik"><span class="nb"><i>m</i> ∈ (−<span class="ul"><span>2</span><span>5</span></span>, 2)</span></p></div></div></details>
+</div>
 </section>
-
-<section class="odp" id="odpowiedzi">
-  <div class="wrap">
-    <h2>Odpowiedzi do zadań z komentarzy</h2>
-    <p>Zadania „Sprawdź się” spod naszych filmów. Najpierw policz sam, potem otwórz.</p>
-    <details>
-      <summary>Podstawy: √(x² + 16) = x + 2. Ile wynosi x?</summary>
+<section class="blok kom" id="odpowiedzi">
+<h2>Odpowiedzi z komentarzy</h2>
+<div class="faq"><details>
+      <summary><span><small>Podstawy</small>√(x² + 16) = x + 2. Ile wynosi x?</span></summary>
       <ol>
         <li>Podnieś obie strony do kwadratu. Po lewej zostaje x² + 16.</li>
         <li>Po prawej (x + 2)² = x² + 4x + 4. Bez 4x wyszłoby 16 = 4 i brak rozwiązań.</li>
@@ -97,8 +69,8 @@
       </ol>
       <p><strong>Odpowiedź: x = 3.</strong> Po podnoszeniu do kwadratu zawsze sprawdź wynik w pierwszym równaniu, bo mogło dojść rozwiązanie, które do niego nie pasuje.</p>
     </details>
-    <details>
-      <summary>Parametr: x² − mx + m + 2 = 0 ma mieć dwa różne rozwiązania, a suma ich kwadratów ma być równa 4. Ile wynosi m?</summary>
+<details>
+      <summary><span><small>Parametr</small>x² − mx + m + 2 = 0 ma mieć dwa różne rozwiązania, a suma ich kwadratów ma być równa 4. Ile wynosi m?</span></summary>
       <ol>
         <li>Dwa różne rozwiązania, więc Δ &gt; 0: m² − 4(m + 2) = m² − 4m − 8 &gt; 0. Zapisz i zostaw.</li>
         <li>Wzory Viète’a: x₁ + x₂ = m, x₁ · x₂ = m + 2.</li>
@@ -107,8 +79,8 @@
       </ol>
       <p><strong>Odpowiedź: m = −2.</strong> Równanie to wtedy x² + 2x = 0, z rozwiązaniami 0 i −2. Suma kwadratów: 0 + 4 = 4.</p>
     </details>
-    <details>
-      <summary>Ciągi: ciąg geometryczny, pierwszy wyraz −3, piąty −48. Jaki jest trzeci?</summary>
+<details>
+      <summary><span><small>Ciągi</small>Ciąg geometryczny, pierwszy wyraz −3, piąty −48. Jaki jest trzeci?</span></summary>
       <ol>
         <li>Od pierwszego do piątego wyrazu są cztery mnożenia: −3 · q⁴ = −48.</li>
         <li>Dzielisz przez −3: q⁴ = 16, więc q = 2 albo q = −2.</li>
@@ -117,8 +89,8 @@
       </ol>
       <p><strong>Odpowiedź: −12.</strong> Wynik 12 odpada: trzeci wyraz ma ten sam znak co pierwszy i piąty.</p>
     </details>
-    <details>
-      <summary>Styczna: f(x) = x³ − 3x + 1 i punkt (0, 1). Ile stycznych przez niego przechodzi?</summary>
+<details>
+      <summary><span><small>Styczna</small>f(x) = x³ − 3x + 1 i punkt (0, 1). Ile stycznych przez niego przechodzi?</span></summary>
       <ol>
         <li>Miejsce styku nazwij t. Styczna: y = (3t² − 3)(x − t) + t³ − 3t + 1.</li>
         <li>Wstaw punkt (0, 1): 1 = −t(3t² − 3) + t³ − 3t + 1.</li>
@@ -127,8 +99,8 @@
       </ol>
       <p><strong>Odpowiedź: 1.</strong> Punkt leży na wykresie tak jak w filmie, ale drugiej stycznej tu nie ma. Dlatego zawsze licz t.</p>
     </details>
-    <details>
-      <summary>Losowanie prezentów: losują 4 osoby. W ilu z 24 układów nikt nie trafia na siebie?</summary>
+<details>
+      <summary><span><small>Losowanie prezentów</small>Losują 4 osoby. W ilu z 24 układów nikt nie trafia na siebie?</span></summary>
       <ol>
         <li>Nazwij osoby A, B, C, D. Osoba A losuje B, C albo D, czyli ma 3 możliwości.</li>
         <li>Załóżmy, że A wylosowała B. Teraz losuje B i też ma 3 możliwości: A, C albo D.</li>
@@ -138,8 +110,8 @@
       </ol>
       <p><strong>Odpowiedź: 9 z 24, czyli 37,5%.</strong></p>
     </details>
-    <details>
-      <summary>Prawdopodobieństwo: test ma 4 pytania ABCD, strzelasz wszystkie. Szansa na co najmniej 2 trafienia?</summary>
+<details>
+      <summary><span><small>Prawdopodobieństwo</small>Test ma 4 pytania ABCD, strzelasz wszystkie. Szansa na co najmniej 2 trafienia?</span></summary>
       <ol>
         <li>Zdarzenie przeciwne: trafiasz 0 albo 1 pytanie.</li>
         <li>Zero trafień: (3/4)⁴ = 81/256.</li>
@@ -148,8 +120,8 @@
       </ol>
       <p><strong>Odpowiedź: 67/256, czyli ok. 26%.</strong></p>
     </details>
-    <details>
-      <summary>Optymalizacja: najmniejsza wartość f(x) = x²/(x − 1) dla x &gt; 1</summary>
+<details>
+      <summary><span><small>Optymalizacja</small>Najmniejsza wartość f(x) = x²/(x − 1) dla x &gt; 1</span></summary>
       <ol>
         <li>Pochodna ilorazu: f′(x) = (2x(x − 1) − x²)/(x − 1)² = (x² − 2x)/(x − 1)².</li>
         <li>f′(x) = 0 dla x = 0 albo x = 2. Do dziedziny należy tylko x = 2.</li>
@@ -158,8 +130,8 @@
       </ol>
       <p><strong>Odpowiedź: 4.</strong></p>
     </details>
-    <details>
-      <summary>Trygonometria: ile rozwiązań ma cos 4x = 1/2 w przedziale [0, 2π]?</summary>
+<details>
+      <summary><span><small>Trygonometria</small>Ile rozwiązań ma cos 4x = 1/2 w przedziale [0, 2π]?</span></summary>
       <ol>
         <li>4x = ±π/3 + 2kπ.</li>
         <li>Dzielisz przez 4 wszystko, także okres: x = ±π/12 + kπ/2.</li>
@@ -167,8 +139,8 @@
       </ol>
       <p><strong>Odpowiedź: 8.</strong> Z okresem 2kπ zamiast kπ/2 zostałyby tylko 2.</p>
     </details>
-    <details>
-      <summary>Parametr: x² + mx + 2m − 3 = 0, dwa różne rozwiązania i (x₁ − x₂)² ≤ 12</summary>
+<details>
+      <summary><span><small>Parametr</small>x² + mx + 2m − 3 = 0, dwa różne rozwiązania i (x₁ − x₂)² ≤ 12</span></summary>
       <ol>
         <li>Δ = m² − 4(2m − 3) = m² − 8m + 12 &gt; 0, czyli m &lt; 2 albo m &gt; 6.</li>
         <li>Z wzorów Viète’a: (x₁ − x₂)² = (x₁ + x₂)² − 4x₁x₂ = m² − 8m + 12.</li>
@@ -177,8 +149,8 @@
       </ol>
       <p><strong>Odpowiedź: m ∈ [0, 2) ∪ (6, 8].</strong> Bez delty wyszłoby całe [0, 8].</p>
     </details>
-    <details>
-      <summary>Urodziny: ile osób musi być w klasie, żeby szansa, że co najmniej dwie mają urodziny tego samego dnia, przekroczyła 90%?</summary>
+<details>
+      <summary><span><small>Urodziny</small>Ile osób musi być w klasie, żeby szansa, że co najmniej dwie mają urodziny tego samego dnia, przekroczyła 90%?</span></summary>
       <ol>
         <li>„Co najmniej dwie” liczysz przez zdarzenie przeciwne: wszyscy mają różne dni.</li>
         <li>Dla n osób: P(A′) = (365 · 364 · … · (366 − n))/365ⁿ, a P(A) = 1 − P(A′).</li>
@@ -186,8 +158,8 @@
       </ol>
       <p><strong>Odpowiedź: 41 osób.</strong> Dla porównania: przy 23 osobach to 50,7%.</p>
     </details>
-    <details>
-      <summary>Ciąg geometryczny: 1, x, 9, y. Ile jest takich ciągów?</summary>
+<details>
+      <summary><span><small>Ciąg geometryczny</small>1, x, 9, y. Ile jest takich ciągów?</span></summary>
       <ol>
         <li>Środkowy wyraz do kwadratu to iloczyn sąsiadów: x² = 1 · 9 = 9, czyli x = 3 albo x = −3.</li>
         <li>Iloraz q = x/1 = x, więc y = 9 · q.</li>
@@ -195,8 +167,8 @@
       </ol>
       <p><strong>Odpowiedź: 2 ciągi:</strong> 1, 3, 9, 27 oraz 1, −3, 9, −27. Bez x = −3 zostałby tylko jeden.</p>
     </details>
-    <details>
-      <summary>Ułamek okresowy: 0,4999… (same dziewiątki bez końca). Jaki to ułamek?</summary>
+<details>
+      <summary><span><small>Ułamek okresowy</small>0,4999… (same dziewiątki bez końca). Jaki to ułamek?</span></summary>
       <ol>
         <li>Rozpisz: 0,4999… = 0,4 + 0,09 + 0,009 + 0,0009 + …</li>
         <li>Od drugiego składnika to szereg geometryczny: a₁ = 0,09, q = 0,1. Warunek |q| &lt; 1 jest spełniony.</li>
@@ -204,64 +176,20 @@
         <li>Razem: 0,4 + 0,1 = 0,5.</li>
       </ol>
       <p><strong>Odpowiedź: 1/2.</strong></p>
-    </details>
-  </div>
+    </details></div>
 </section>
-
-<section class="zamek">
-  <div class="wrap">
-    <h2>Zadanie z pełnej wersji</h2>
-    <p>W rozdziale 1 jest 20 takich zadań. Poniżej jedno z trudnych, za 5 pkt. Spróbuj.</p>
-    <div class="karta">
-      <img src="img/z7-tresc.webp" width="1297" height="191" loading="lazy" alt="Zadanie 18, trudne, za 5 punktów: równanie (m − 3)x² − 2mx + m + 1 = 0, gdzie m ≠ 3, ma dwa różne rozwiązania rzeczywiste x₁, x₂ spełniające warunek x₁³ + x₂³ < x₁ + x₂.">
-      <div class="rozw">
-        <img src="img/z7-rozw.webp" width="1297" height="865" loading="lazy" alt="">
-        <div class="na-wierzchu">
-          <p>Rozwiązanie z punktacją i 19 kolejnych zadań z parametrem są w pełnej wersji.</p>
-          <a class="btn btn-main" href="https://buy.stripe.com/28E5kEflM2JzcWk88L0Ny00">Kup za 39 zł</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="spis">
-  <div class="wrap">
-    <h2>Co jest w pełnej wersji</h2>
-    <a class="strona-ksiazki" href="img/s03.webp"><img src="img/s03.webp" width="1297" height="1404" loading="lazy" alt="Spis treści pełnej wersji, 63 strony: 1. Równanie kwadratowe z parametrem, 2. Optymalizacja z pochodną, 3. Ciągi i szereg geometryczny, 4. Prawdopodobieństwo i kombinatoryka, 5. Równania trygonometryczne, 6. Pochodna i styczna, Część B: jak to zdać, Rozwiązania."></a>
-  </div>
-</section>
-
-<section class="koniec-probki">
-  <div class="wrap">
-    <h2>Pełna wersja: 6 typów, 120 zadań</h2>
-    <ul>
-      <li>6 typów zadań, które były prawie na każdej maturze od 2023 roku, każdy z przepisem i ramką „Tutaj tracisz punkty!”.</li>
-      <li>120 nowych zadań w stylu CKE, od łatwych do trudnych, z pełnymi rozwiązaniami i punktacją przy każdym kroku.</li>
-      <li>Część B: plan powtórek do maja, kolejność zadań na egzaminie i własny arkusz z jednym zadaniem z każdego rozdziału.</li>
-    </ul>
-    <div class="price"><span class="now">39 zł</span><span class="later">mniej niż godzina korepetycji</span></div>
-    <div class="buttons">
-      <a class="btn btn-main" href="https://buy.stripe.com/28E5kEflM2JzcWk88L0Ny00">Kup za 39 zł</a>
-    </div>
-    <p class="small">Płacisz BLIK-iem albo kartą. Plik dostajesz od razu po płatności, dlatego po zakupie nie przysługuje 14 dni na odstąpienie od umowy (<a href="../regulamin.html">regulamin</a>, §&nbsp;6).</p>
-  </div>
-</section>
-</main>
-
-<div class="pasek">
-  <span class="co"><strong>39 zł</strong><span>pełna wersja, 120 zadań</span></span>
-  <a class="btn btn-main" href="https://buy.stripe.com/28E5kEflM2JzcWk88L0Ny00">Kup za 39 zł</a>
+<section class="kup"><div>
+<h2>Parametr to 1 z 6 typów</h2>
+<p>W pełnej wersji jest 120 zadań. Każde ma rozwiązanie i punktację.</p>
+<a class="b" href="../kup/">Kup za 39 zł</a>
+<p class="lin"><a href="../">Zobacz, co jest w środku</a><a href="../znam-to-zadanie-probka.pdf">Pobierz próbkę PDF</a></p>
+<p class="m">Plik dostajesz od razu po płatności, dlatego po zakupie nie przysługuje 14 dni na odstąpienie od umowy (<a href="../regulamin.html">regulamin</a>, §&nbsp;6).</p>
+</div></section>
 </div>
-
-<footer>
-  <div class="wrap">
-    <p>Kontakt w sprawach technicznych i reklamacji: <a class="mail" href="mailto:czystamatura@gmail.com">czystamatura@gmail.com</a></p>
-    <p class="links"><a href="../regulamin.html">Regulamin i dane sprzedawcy</a> <a href="../polityka-prywatnosci.html">Polityka prywatności</a></p>
-    <p>Wszystkie zadania są autorskie. Ta publikacja nie jest wydawnictwem CKE ani nie jest z nią powiązana.</p>
-    <p>© 2026 Czysta matura</p>
-  </div>
-</footer>
-
+</main>
+<footer><p>Kontakt w sprawach technicznych i reklamacji: <a href="mailto:czystamatura@gmail.com">czystamatura@gmail.com</a></p>
+<div><a href="../regulamin.html">Regulamin i dane sprzedawcy</a><a href="../polityka-prywatnosci.html">Polityka prywatności</a></div>
+<p>Wszystkie zadania są autorskie. Ta publikacja nie jest wydawnictwem CKE ani nie jest z nią powiązana.</p><p>© 2026 Czysta matura</p></footer>
+<script type="module" src="probka.js?v=1"></script>
 </body>
 </html>
