@@ -12,244 +12,176 @@
 <link rel="icon" href="img/logo.png">
 <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="start.css?v=2">
+<script>(function(){var d=document.documentElement,n=navigator;try{if(matchMedia("(prefers-reduced-motion:reduce)").matches||(n.connection&&n.connection.saveData)||(n.deviceMemory&&n.deviceMemory<2))return;var c=document.createElement("canvas"),g=c.getContext("webgl2",{failIfMajorPerformanceCaveat:true});if(!g)return;var e=g.getExtension("WEBGL_lose_context");if(e)e.loseContext();d.classList.add("tri");var l=document.createElement("link");l.rel="modulepreload";l.href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js";document.head.appendChild(l)}catch(x){}})()</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b741fb530da64ee1ac485eef72e8cc29"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
-
+<div id="tlo"></div>
 <header class="top">
-  <div class="wrap">
-    <a class="wordmark" href="./">Czysta matura</a>
-    <nav aria-label="Sekcje">
-      <a href="#w-srodku">Co jest w środku</a>
-      <a href="#zadanie">Zadanie na próbę</a>
-      <a href="#spis">Spis treści</a>
-      <a href="#pytania">Pytania</a>
-    </nav>
-  </div>
+<a href="./">Czysta matura</a>
+<nav aria-label="Sekcje"><a href="#w-srodku">Co jest w środku</a><a href="#zadanie">Zadanie na próbę</a><a href="#spis">Spis treści</a><a href="#pytania">Pytania</a></nav>
+<a class="b" href="kup/">Kup za 39 zł</a>
 </header>
-
+<div class="nap"><h1>Znam to <br>zadanie</h1><img class="zast" src="img/okladka.webp" width="744" height="1052" loading="lazy" alt="Okładka ebooka Znam to zadanie."></div>
+<canvas class="plotno" aria-hidden="true"></canvas>
 <main>
-<section class="hero">
-  <div class="wrap">
-    <div class="stack">
-      <h1>Znam to zadanie</h1>
-      <p class="lead">Matura rozszerzona z matematyki 2027. 120 nowych zadań z 6 typów, które wracają prawie co roku, z rozwiązaniami i punktacją.</p>
-      <div class="buy" id="kup">
-        <div class="buttons">
-          <a class="btn btn-main" href="kup/">Kup za 39 zł</a>
-          <a class="btn btn-ghost" href="probka/">Zobacz darmową próbkę</a>
-        </div>
-        <p class="small">PDF, 63 strony. Płacisz BLIK-iem albo kartą. Plik dostajesz od razu po płatności, dlatego po zakupie nie przysługuje 14 dni na odstąpienie od umowy (<a href="regulamin.html">regulamin</a>, §&nbsp;6).</p>
-        <p class="small countdown"><strong id="dni">141 dni</strong> do matury: wtorek 11 maja 2027, godz. 9:00.</p>
-      </div>
-    </div>
-    <figure class="kartka">
-      <p>Równanie <i>x</i><sup>2</sup> − (<i>m</i> + 3)<i>x</i> + <i>m</i> + 6 = 0 ma dwa różne rozwiązania rzeczywiste dodatnie.</p>
-      <ol>
-        <li><span>Δ = (<i>m</i> + 5)(<i>m</i> − 3) &gt; 0<br><i>m</i> ∈ (−∞, −5) ∪ (3, ∞)</span><b>+1 pkt</b></li>
-        <li><span><i>m</i> + 3 &gt; 0 oraz <i>m</i> + 6 &gt; 0<br><i>m</i> &gt; −3</span><b>+1 pkt</b></li>
-        <li class="wynik"><span><em><i>m</i> &gt; 3</em></span><b>+1 pkt</b></li>
-      </ol>
-      <figcaption>Przy każdym kroku widzisz, za co jest punkt.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="claim">
-  <div class="wrap">
-    <p>Arkusze CKE już znasz na pamięć. Tu masz nowe zadania, które wyglądają dokładnie jak maturalne.</p>
-    <p>Zadania z arkuszy robi się w szkole, więc po drugim razie pamiętasz już wynik. Zbiory zadań ćwiczą dużo rzeczy, których na maturze nie ma. Tu są tylko typy zadań z matury, a do każdego 20 nowych wariantów ułożonych od łatwych do trudnych.</p>
-  </div>
-</section>
-
-<section class="block" id="w-srodku">
-  <div class="wrap">
-    <div class="intro text">
-      <h2>6 typów zadań to średnio 55% punktów</h2>
-      <p>Przeszliśmy przez wszystkie matury w nowej formule i policzyliśmy, za co CKE daje najwięcej punktów. Do książki weszły typy, które były prawie na każdej z nich.</p>
-    </div>
-    <div class="types" role="list" aria-label="Typy zadań w książce">
-      <div class="type" role="listitem"><span class="name">Równanie kwadratowe z parametrem<span>wzory Viète'a, 8 na 8 matur</span></span><span class="bar" aria-hidden="true"><i style="width:86.7%"></i></span><span class="pts">5,2 pkt<small>średnio</small></span></div>
-      <div class="type" role="listitem"><span class="name">Optymalizacja z pochodną<span>ostatnie zadanie, 8 na 8 matur</span></span><span class="bar" aria-hidden="true"><i style="width:98.3%"></i></span><span class="pts">5,9 pkt<small>średnio</small></span></div>
-      <div class="type" role="listitem"><span class="name">Ciągi i szereg geometryczny<span>8 na 8 matur</span></span><span class="bar" aria-hidden="true"><i style="width:86.7%"></i></span><span class="pts">5,2 pkt<small>średnio</small></span></div>
-      <div class="type" role="listitem"><span class="name">Prawdopodobieństwo i kombinatoryka<span>Bernoulli, warunkowe, 8 na 8 matur</span></span><span class="bar" aria-hidden="true"><i style="width:76.7%"></i></span><span class="pts">4,6 pkt<small>średnio</small></span></div>
-      <div class="type" role="listitem"><span class="name">Równania trygonometryczne<span>8 na 8 matur</span></span><span class="bar" aria-hidden="true"><i style="width:68.3%"></i></span><span class="pts">4,1 pkt<small>średnio</small></span></div>
-      <div class="type" role="listitem"><span class="name">Pochodna i styczna<span>6 na 8 matur, prawie zawsze to samo zadanie</span></span><span class="bar" aria-hidden="true"><i style="width:40%"></i></span><span class="pts">2,4 pkt<small>średnio</small></span></div>
-    </div>
-    <div class="types-foot">
-      <span class="muted">Matury CKE w formule 2023: maj i czerwiec 2023–2026. Pasek w skali 0–6 pkt.</span>
-      <span>Razem średnio <strong>27,5 pkt z 50</strong> na każdej maturze.</span>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="zadanie">
-  <div class="wrap">
-    <div class="intro text">
-      <h2>Sprawdź się na jednym zadaniu</h2>
-      <p>To zadanie 1.3 z rozdziału o parametrze, za 3&nbsp;pkt. Rozwiąż je na kartce, zanim zajrzysz do rozwiązania.</p>
-    </div>
-    <div class="task">
-      <p class="task-head"><strong>Zadanie 1.3.</strong> <span class="stars" aria-label="Poziom łatwy">★<s>★★</s></span> <span class="muted">(0–3 pkt)</span></p>
-      <p>Wyznacz wszystkie wartości parametru <var>m</var>, dla których równanie (<var>m</var> + 1)<var>x</var><sup>2</sup> − 4<var>x</var> + 1 = 0 ma dokładnie jedno rozwiązanie rzeczywiste.</p>
-      <details>
-        <summary>Pokaż rozwiązanie</summary>
-        <div class="sol">
-          <p><strong>Odpowiedź:</strong> <var>m</var> ∈ {−1, 3}</p>
-          <div class="krok"><p>Dla <var>m</var> = −1 równanie ma postać −4<var>x</var> + 1 = 0, czyli jedno rozwiązanie <var>x</var> = ¼. Pasuje.</p><span class="pkt">+1 pkt</span></div>
-          <div class="krok"><p>Dla <var>m</var> ≠ −1 równanie jest kwadratowe. Jedno rozwiązanie jest wtedy, gdy Δ = 16 − 4(<var>m</var> + 1) = 12 − 4<var>m</var> = 0, czyli <var>m</var> = 3.</p><span class="pkt">+1 pkt</span></div>
-          <div class="krok"><p>Dla <var>m</var> = 3 równanie to 4<var>x</var><sup>2</sup> − 4<var>x</var> + 1 = (2<var>x</var> − 1)<sup>2</sup> = 0, czyli jedno rozwiązanie <var>x</var> = ½. Łączymy oba przypadki.</p><span class="pkt">+1 pkt</span></div>
-        </div>
-        <p class="small">Tu najłatwiej stracić punkt: przy <var>m</var> = −1 równanie jest liniowe i ten przypadek trzeba sprawdzić osobno.</p>
-      </details>
-    </div>
-    <p><a class="btn btn-ghost" href="probka/">Zobacz próbkę: przepis i 6 zadań z rozwiązaniami</a></p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <div class="intro text">
-      <h2>Najpierw przepis, potem coraz trudniejsze warianty</h2>
-      <p>Każdy rozdział ma ten sam układ.</p>
-    </div>
-    <ol class="parts">
-      <li class="part"><h3>Przepis</h3><p>Jedna strona: jak rozpoznać zadanie, co liczyć krok po kroku, za co CKE daje punkty i ramka „Tutaj tracisz punkty!”.</p></li>
-      <li class="part"><h3>Przykład</h3><p>Zadanie rozwiązane w całości. Dopisek <span class="pkt">+1 pkt</span> pokazuje, za który krok jest punkt.</p></li>
-      <li class="part"><h3>20 zadań</h3><p><span class="stars" aria-label="Poziom łatwy">★<s>★★</s></span> za 2–3 pkt, <span class="stars" aria-label="Poziom średni">★★<s>★</s></span> za 4 pkt, <span class="stars" aria-label="Poziom trudny">★★★</span> za 5–6 pkt. Pełne rozwiązania z punktacją na końcu książki.</p></li>
-      <li class="part"><h3>Zadania z matur CKE</h3><p>Numery prawdziwych zadań tego typu z arkuszy. Robisz je na koniec, jak sprawdzian.</p></li>
-    </ol>
-    <div class="pages">
-      <figure><img src="img/strona-05.webp" width="909" height="1286" loading="lazy" alt="Strona z przepisem na równanie kwadratowe z parametrem."><figcaption>Przepis na zadanie z parametrem</figcaption></figure>
-      <figure><img src="img/strona-06.webp" width="909" height="1286" loading="lazy" alt="Strona z ramką Tutaj tracisz punkty i przykładem z punktacją."><figcaption>Pułapki i przykład z punktacją</figcaption></figure>
-      <figure><img src="img/strona-38.webp" width="909" height="1286" loading="lazy" alt="Strona z rozwiązaniami zadań, przy każdym kroku znaczek punktu."><figcaption>Rozwiązania: punkt za każdy krok</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <div class="intro text">
-      <h2>Dla Ciebie, jeśli podstawy już masz</h2>
-    </div>
-    <div class="who">
-      <div>
-        <p class="score num">40% <span aria-label="do">→</span> 70–90%</p>
-        <p>Umiesz policzyć deltę i rozwiązać równanie kwadratowe, ale w zadaniu maturalnym z parametrem albo z pochodną nie wiesz, od czego zacząć. Książka prowadzi Cię od przepisu przez proste przykłady do trudnych wariantów. Na maturze trafiasz na zadanie, które już znasz.</p>
-        <p class="small">Książka nie gwarantuje wyniku. Wynik zależy od tego, ile zadań sam przerobisz.</p>
-      </div>
-      <div>
-        <h3>Część B: jak to zdać</h3>
-        <ul>
-          <li>plan nauki od grudnia do maja</li>
-          <li>własny arkusz na 180 minut ze stoperem</li>
-          <li>kolejność zadań na egzaminie i kiedy odpuścić zadanie</li>
-          <li>co jest na karcie wzorów CKE, a co musisz umieć sam</li>
-          <li>sen, stres i dzień egzaminu</li>
-        </ul>
-        <p class="muted">Napisana przez autora, który zdał rozszerzenie w maju 2026 na 92%.</p>
-      </div>
-    </div>
-    <p class="muted text">Ta książka nie uczy matematyki od zera. Jeśli delta i równania kwadratowe to dla Ciebie nowość, zacznij od podręcznika.</p>
-  </div>
-</section>
-
-<section class="block" id="spis">
-  <div class="wrap">
-    <div class="intro text">
-      <h2>Spis treści: 63 strony, 120 zadań</h2>
-    </div>
-    <ol class="toc">
-      <li class="main">Jak korzystać z tej książki<span class="p">4</span></li>
-      <li class="main">1. Równanie kwadratowe z parametrem<span class="p">5</span></li>
-      <li class="main">2. Optymalizacja z pochodną<span class="p">10</span></li>
-      <li class="main">3. Ciągi i szereg geometryczny<span class="p">15</span></li>
-      <li class="main">4. Prawdopodobieństwo i kombinatoryka<span class="p">20</span></li>
-      <li class="main">5. Równania trygonometryczne<span class="p">25</span></li>
-      <li class="main">6. Pochodna i styczna<span class="p">29</span></li>
-      <li class="main">Część B. Jak to zdać<span class="p">33</span></li>
-      <li class="sub">Plan od grudnia do maja<span class="p">33</span></li>
-      <li class="sub">Własny arkusz: 180 minut ze stoperem<span class="p">34</span></li>
-      <li class="sub">Na egzaminie<span class="p">34</span></li>
-      <li class="sub">Karta wzorów<span class="p">35</span></li>
-      <li class="sub">Sen, stres, ostatni tydzień i dzień egzaminu<span class="p">36</span></li>
-      <li class="main">Rozwiązania<span class="p">37</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="block" id="pytania">
-  <div class="wrap">
-    <div class="intro text">
-      <h2>Zanim kupisz</h2>
-    </div>
-    <div class="faq">
-      <details><summary>Arkusze CKE są za darmo. Po co mi to?</summary><div><p>Arkusze warto robić i książka do nich odsyła. Problem w tym, że jest ich kilkanaście i większość robisz w szkole, więc szybko pamiętasz rozwiązania. Tu dostajesz 20 nowych zadań do każdego typu, ułożonych od łatwych do trudnych.</p></div></details>
-      <details><summary>Jak dostanę plik?</summary><div><p>Od razu po płatności zobaczysz link do pobrania PDF-a. Ten sam link przyjdzie mailem razem z fakturą.</p></div></details>
-      <details><summary>Czy otworzę to na telefonie?</summary><div><p>Tak. To zwykły PDF bez zabezpieczeń. Otworzysz go na telefonie, tablecie i komputerze. Możesz go też wydrukować.</p></div></details>
-      <details><summary>Co to jest „wersja 2”?</summary><div><p>W styczniu planujemy dodać kolejne typy zadań, m.in. planimetrię, geometrię analityczną i stereometrię. Pojawi się w tym samym folderze co pierwsza wersja. Jeśli kupisz teraz, nie płacisz za nią nic.</p></div></details>
-      <details><summary>Jak mogę zapłacić?</summary><div><p>BLIK-iem albo kartą, przez Stripe. Nie zakładasz konta.</p></div></details>
-      <details><summary>Czy mogę zwrócić ebook?</summary><div><p>Ebook to plik dostarczany od razu, więc po pobraniu nie przysługuje 14 dni na odstąpienie od umowy. Zgadzasz się na to przy płatności. Jeśli plik nie działa albo w rozwiązaniu jest błąd, napisz do nas. Szczegóły są w <a href="regulamin.html">regulaminie</a>.</p></div></details>
-      <details><summary>Czy odpowiadacie na pytania o zadania?</summary><div><p>Nie. Mail służy tylko do spraw technicznych i reklamacji, np. „nie doszedł plik” albo „w rozwiązaniu jest błąd”.</p></div></details>
-    </div>
-  </div>
-</section>
-
-<section class="block final" id="koniec">
-  <div class="wrap">
-    <h2>Chcesz na maturze pomyśleć: znam to zadanie?</h2>
-    <div class="price"><span class="now">39 zł</span></div>
-    <div class="buttons">
-      <a class="btn btn-main" href="kup/">Kup za 39 zł</a>
-      <a class="btn btn-ghost" href="probka/">Zobacz darmową próbkę</a>
-    </div>
-    <p class="small">Plik dostajesz od razu po płatności, dlatego po zakupie nie przysługuje 14 dni na odstąpienie od umowy (<a href="regulamin.html">regulamin</a>, §&nbsp;6). Jeśli plik nie działa albo w rozwiązaniu jest błąd, napisz do nas.</p>
-  </div>
-</section>
-</main>
-
-<div class="buybar" id="buybar" hidden>
-  <span><strong>39 zł</strong></span>
-  <a class="btn btn-main" href="kup/">Kup</a>
+<section class="sc"><div class="s">
+<p>120 nowych zadań na maturę rozszerzoną z matematyki 2027, z punktacją za każdy krok.</p>
+<div class="rz" id="kup"><a class="b" href="kup/">Kup za 39 zł</a><a class="l" href="probka/">Zobacz darmową próbkę</a></div>
+</div></section>
+<section class="sc"><div class="s">
+<h2>Weź kartkę 10 na 10 cm</h2>
+<p>Wycinasz w rogach cztery kwadraty o boku <i>x</i> i składasz pudełko. Jakie <i>x</i> daje największą objętość? Optymalizacja była na 8 z 8 matur.</p>
+</div></section>
+<section class="sc trzy"><div class="s">
+<h2>Kiedy zmieści się najwięcej?</h2>
+<div class="wyk"><div class="licz"><span><i>x</i> = <span id="vx"></span> cm</span><b><span id="vv"></span> cm³</b></div>
+<svg viewBox="0 0 430 150" aria-hidden="true"><path id="kr" fill="none" stroke="#fff" stroke-width="3"/><circle id="pk" r="9" fill="#fff"/></svg>
+<input id="sx" type="range" min="0.05" max="4.95" step="0.01" aria-label="Bok wycinanego kwadratu w centymetrach"></div>
+</div></section>
+<section class="sc"><div class="s">
+<h2>Sam wynik to nie całość</h2>
+<ol class="kr">
+<li><span><i>V</i>(<i>x</i>) = <i>x</i>(10 − 2<i>x</i>)<sup>2</sup>, gdzie 0 &lt; <i>x</i> &lt; 5</span><b>+1 pkt</b></li>
+<li><span><i>V</i>′(<i>x</i>) = 4(3<i>x</i> − 5)(<i>x</i> − 5) = 0, czyli <i>x</i> = <sup>5</sup>⁄<sub>3</sub></span><b>+1 pkt</b></li>
+<li><span><i>V</i>′ zmienia znak z plusa na minus, więc to maksimum</span><b>+1 pkt</b></li>
+</ol>
+<p>W ebooku przy każdym kroku widzisz, za co jest punkt.</p>
+</div></section>
+<section class="sc"><span class="kotw" id="w-srodku"></span><div class="s">
+<h2>6 typów, średnio 27,5 z 50 punktów</h2>
+<div class="ty">
+<button type="button" aria-pressed="true"><span>Równanie kwadratowe z parametrem</span><span>5,2 pkt</span></button>
+<button type="button" aria-pressed="false"><span>Optymalizacja z pochodną</span><span>5,9 pkt</span></button>
+<button type="button" aria-pressed="false"><span>Ciągi i szereg geometryczny</span><span>5,2 pkt</span></button>
+<button type="button" aria-pressed="false"><span>Prawdopodobieństwo i kombinatoryka</span><span>4,6 pkt</span></button>
+<button type="button" aria-pressed="false"><span>Równania trygonometryczne</span><span>4,1 pkt</span></button>
+<button type="button" aria-pressed="false"><span>Pochodna i styczna</span><span>2,4 pkt</span></button>
 </div>
+<p class="m">Średnia z 8 matur CKE, maj i czerwiec <span class="nb">2023–2026</span>.</p>
+</div></section>
+<section class="sc kon"><div class="s">
+<h2>120 zadań, które wyglądają jak maturalne</h2>
+<p>PDF, 63 strony. Płacisz BLIK-iem albo kartą.</p>
+<div class="rz"><a class="b" href="kup/">Kup za 39 zł</a><a class="l" href="probka/">Zobacz darmową próbkę</a></div>
+<p class="m">Plik dostajesz od razu po płatności, dlatego po zakupie nie przysługuje 14 dni na odstąpienie od umowy (<a href="regulamin.html">regulamin</a>, §&nbsp;6).</p>
+</div></section>
+
+<div class="dol">
+<section class="p haslo">
+<h2>Arkusze CKE już znasz na pamięć</h2>
+<p>Robi się je w szkole, więc po drugim razie pamiętasz wynik. Zbiory zadań ćwiczą dużo rzeczy, których na maturze nie ma. Tu są tylko typy zadań z matury, a do każdego 20 nowych wariantów, od łatwych do trudnych.</p>
+</section>
+
+<section class="p zad" id="zadanie"><div class="kartka">
+<div class="lewa">
+<h2>Sprawdź się na jednym zadaniu</h2>
+<p>Zadanie 1.3 z rozdziału o parametrze, 3&nbsp;punkty. Rozwiąż je na kartce, zanim zajrzysz do rozwiązania.</p>
+</div>
+<div class="prawa">
+<p class="tresc">Wyznacz wszystkie wartości parametru <i>m</i>, dla których równanie <span class="nb">(<i>m</i> + 1)<i>x</i><sup>2</sup> − 4<i>x</i> + 1 = 0</span> ma dokładnie jedno rozwiązanie rzeczywiste.</p>
+<details>
+<summary>Pokaż rozwiązanie</summary>
+<div class="krok"><p>Dla <i>m</i> = −1 równanie ma postać −4<i>x</i> + 1 = 0, czyli jedno rozwiązanie <i>x</i> = ¼. Pasuje.</p><b>+1 pkt</b></div>
+<div class="krok"><p>Dla <i>m</i> ≠ −1 równanie jest kwadratowe. Jedno rozwiązanie jest wtedy, gdy Δ = 16 − 4(<i>m</i> + 1) = 12 − 4<i>m</i> = 0, czyli <i>m</i> = 3.</p><b>+1 pkt</b></div>
+<div class="krok"><p>Dla <i>m</i> = 3 równanie to 4<i>x</i><sup>2</sup> − 4<i>x</i> + 1 = (2<i>x</i> − 1)<sup>2</sup> = 0, czyli jedno rozwiązanie <i>x</i> = ½. Łączymy oba przypadki.</p><b>+1 pkt</b></div>
+<p class="wynik"><i>m</i> = −1 lub <i>m</i> = 3</p>
+<p class="uwaga">Tu najłatwiej stracić punkt: przy <i>m</i> = −1 równanie jest liniowe i ten przypadek trzeba sprawdzić osobno.</p>
+</details>
+<p><a class="l" href="probka/">Zobacz próbkę: przepis i 6 zadań z rozwiązaniami</a></p>
+</div>
+</div></section>
+
+<section class="p uklad">
+<div>
+<h2>Najpierw przepis, potem trudniejsze warianty</h2>
+<ol class="czesci">
+<li><h3>Przepis</h3><p>Jedna strona: jak rozpoznać zadanie, co liczyć krok po kroku i gdzie tracisz punkty.</p></li>
+<li><h3>Przykład</h3><p>Zadanie rozwiązane w całości. Przy każdym kroku widać, za co jest punkt.</p></li>
+<li><h3>20 zadań</h3><p>Od łatwych za 2–3 pkt do trudnych za 5–6 pkt. Pełne rozwiązania z punktacją są na końcu książki.</p></li>
+<li><h3>Zadania z matur CKE</h3><p>Numery prawdziwych zadań tego typu z arkuszy. Robisz je na koniec, jak sprawdzian.</p></li>
+</ol>
+</div>
+<div class="strony" tabindex="0" role="group" aria-label="Strony z ebooka">
+<figure><img src="img/strona-05.webp" width="909" height="1286" loading="lazy" alt="Strona z przepisem na równanie kwadratowe z parametrem."><figcaption>Przepis na zadanie z parametrem</figcaption></figure>
+<figure><img src="img/strona-06.webp" width="909" height="1286" loading="lazy" alt="Strona z ramką Tutaj tracisz punkty i przykładem z punktacją."><figcaption>Pułapki i przykład</figcaption></figure>
+<figure><img src="img/strona-38.webp" width="909" height="1286" loading="lazy" alt="Strona z rozwiązaniami zadań, przy każdym kroku znaczek punktu."><figcaption>Rozwiązania z punktami</figcaption></figure>
+</div>
+</section>
+
+<section class="p kto">
+<h2>Masz 40%, chcesz 70–90%</h2>
+<div>
+<p>Umiesz policzyć deltę i rozwiązać równanie kwadratowe, ale w zadaniu maturalnym z parametrem albo z pochodną nie wiesz, od czego zacząć. Książka prowadzi cię od przepisu przez proste przykłady do trudnych wariantów.</p>
+<p>Nie uczy matematyki od zera. Jeśli delta to dla ciebie nowość, zacznij od podręcznika.</p>
+<p>Książka nie gwarantuje wyniku. Wynik zależy od tego, ile zadań sam przerobisz.</p>
+</div>
+<div>
+<h3>Część B: jak to zdać</h3>
+<ul>
+<li>plan nauki od grudnia do maja</li>
+<li>własny arkusz na 180 minut ze stoperem</li>
+<li>kolejność zadań na egzaminie i kiedy odpuścić zadanie</li>
+<li>co jest na karcie wzorów CKE, a co musisz umieć sam</li>
+<li>sen, stres i dzień egzaminu</li>
+</ul>
+<p>Autor zdał rozszerzenie w maju 2026 na 92%.</p>
+</div>
+</section>
+
+<section class="p spis" id="spis">
+<h2>Spis treści: 63&nbsp;strony, 120&nbsp;zadań</h2>
+<ol class="toc">
+<li><span>Jak korzystać z tej książki</span><span>4</span></li>
+<li><span>1. Równanie kwadratowe z parametrem</span><span>5</span></li>
+<li><span>2. Optymalizacja z pochodną</span><span>10</span></li>
+<li><span>3. Ciągi i szereg geometryczny</span><span>15</span></li>
+<li><span>4. Prawdopodobieństwo i kombinatoryka</span><span>20</span></li>
+<li><span>5. Równania trygonometryczne</span><span>25</span></li>
+<li><span>6. Pochodna i styczna</span><span>29</span></li>
+<li><span>Część B. Jak to zdać</span><span>33</span></li>
+<li class=sub><span>Plan od grudnia do maja</span><span>33</span></li>
+<li class=sub><span>Własny arkusz: 180 minut ze stoperem</span><span>34</span></li>
+<li class=sub><span>Na egzaminie</span><span>34</span></li>
+<li class=sub><span>Karta wzorów</span><span>35</span></li>
+<li class=sub><span>Sen, stres, ostatni tydzień i dzień egzaminu</span><span>36</span></li>
+<li><span>Rozwiązania</span><span>37</span></li>
+</ol>
+</section>
+
+<section class="p pyt" id="pytania">
+<h2>Zanim kupisz</h2>
+<div class="faq">
+<details><summary>Arkusze CKE są za darmo. Po co mi to?</summary><p>Arkusze warto robić i książka do nich odsyła. Problem w tym, że jest ich kilkanaście i większość robisz w szkole, więc szybko pamiętasz rozwiązania. Tu dostajesz 20 nowych zadań do każdego typu, ułożonych od łatwych do trudnych.</p></details>
+<details><summary>Jak dostanę plik?</summary><p>Od razu po płatności zobaczysz link do pobrania PDF-a. Ten sam link przyjdzie mailem razem z fakturą.</p></details>
+<details><summary>Czy otworzę to na telefonie?</summary><p>Tak. To zwykły PDF bez zabezpieczeń. Otworzysz go na telefonie, tablecie i komputerze. Możesz go też wydrukować.</p></details>
+<details><summary>Co to jest „wersja 2”?</summary><p>W styczniu planujemy dodać kolejne typy zadań, m.in. planimetrię, geometrię analityczną i stereometrię. Pojawi się w tym samym folderze co pierwsza wersja. Jeśli kupisz teraz, nie płacisz za nią nic.</p></details>
+<details><summary>Jak mogę zapłacić?</summary><p>BLIK-iem albo kartą, przez Stripe. Nie zakładasz konta.</p></details>
+<details><summary>Czy mogę zwrócić ebook?</summary><p>Ebook to plik dostarczany od razu, więc po pobraniu nie przysługuje 14 dni na odstąpienie od umowy. Zgadzasz się na to przy płatności. Jeśli plik nie działa albo w rozwiązaniu jest błąd, napisz do nas. Szczegóły są w <a href="regulamin.html">regulaminie</a>.</p></details>
+<details><summary>Czy odpowiadacie na pytania o zadania?</summary><p>Nie. Mail służy tylko do spraw technicznych i reklamacji, np. „nie doszedł plik” albo „w rozwiązaniu jest błąd”.</p></details>
+</div>
+</section>
+
+<section class="p kup" id="koniec">
+<div>
+<h2>Chcesz na maturze pomyśleć: znam to zadanie?</h2>
+<p id="dni">Matura: wtorek 11 maja 2027, godz. 9:00.</p>
+<div class="rz"><a class="b" href="kup/">Kup za 39 zł</a><a class="l" href="probka/">Zobacz darmową próbkę</a></div>
+<p class="m">Plik dostajesz od razu po płatności, dlatego po zakupie nie przysługuje 14 dni na odstąpienie od umowy (<a href="regulamin.html">regulamin</a>, §&nbsp;6). Jeśli plik nie działa albo w rozwiązaniu jest błąd, napisz do nas.</p>
+</div>
+<img src="img/okladka.webp" width="744" height="1052" loading="lazy" alt="Okładka ebooka Znam to zadanie.">
+</section>
 
 <footer>
-  <div class="wrap">
-    <p>Kontakt w sprawach technicznych i reklamacji: <a class="mail" href="mailto:czystamatura@gmail.com">czystamatura@gmail.com</a></p>
-    <p class="links"><a href="https://www.instagram.com/czystamatura/">Instagram</a> <a href="https://www.tiktok.com/@czystamatura">TikTok</a> <a href="https://www.youtube.com/@czystamatura">YouTube</a></p>
-    <p class="links"><a href="regulamin.html">Regulamin i dane sprzedawcy</a> <a href="polityka-prywatnosci.html">Polityka prywatności</a></p>
-    <p>Wszystkie zadania są autorskie. Ta publikacja nie jest wydawnictwem CKE ani nie jest z nią powiązana.</p>
-    <p>© 2026 Czysta matura</p>
-  </div>
+<p>Kontakt w sprawach technicznych i reklamacji: <a href="mailto:czystamatura@gmail.com">czystamatura@gmail.com</a></p>
+<div><a href="https://www.instagram.com/czystamatura/">Instagram</a><a href="https://www.tiktok.com/@czystamatura">TikTok</a><a href="https://www.youtube.com/@czystamatura">YouTube</a><a href="regulamin.html">Regulamin i dane sprzedawcy</a><a href="polityka-prywatnosci.html">Polityka prywatności</a></div>
+<p>Wszystkie zadania są autorskie. Ta publikacja nie jest wydawnictwem CKE ani nie jest z nią powiązana.</p>
+<p>© 2026 Czysta matura</p>
 </footer>
-
-<script>
-  (function () {
-    var el = document.getElementById("dni");
-    var start = Date.UTC(2027, 4, 11, 7, 0, 0);
-    var dni = Math.ceil((start - Date.now()) / 86400000);
-    if (dni > 1) {
-      el.textContent = dni + " dni";
-    } else {
-      el.parentNode.textContent = "Matura: wtorek 11 maja 2027, godz. 9:00.";
-    }
-
-    var bar = document.getElementById("buybar");
-    if (!("IntersectionObserver" in window)) return;
-    var kup = document.getElementById("kup");
-    var koniec = document.getElementById("koniec");
-    var widac = { kup: true, koniec: false };
-    function pokaz() { bar.hidden = widac.kup || widac.koniec; }
-    new IntersectionObserver(function (wpisy) {
-      wpisy.forEach(function (w) { widac[w.target.id] = w.isIntersecting; });
-      pokaz();
-    }).observe(kup);
-    new IntersectionObserver(function (wpisy) {
-      wpisy.forEach(function (w) { widac[w.target.id] = w.isIntersecting; });
-      pokaz();
-    }).observe(koniec);
-  })();
-</script>
+</div>
+</main>
+<script type="module" src="start.js?v=2"></script>
 </body>
 </html>
