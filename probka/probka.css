@@ -105,4 +105,11 @@ html{scroll-padding-top:76px}
 .ste{margin-left:-48px}
 }
 @media(max-width:350px){.zd{--t:1.05rem;--e:1.35rem}}
+.mgla{margin-left:-28px;padding-left:28px;user-select:none;-webkit-mask:linear-gradient(#000 50%,transparent 92%);mask:linear-gradient(#000 50%,transparent 92%)}
+.mgla :is(h4,.rach,.wni){filter:blur(7px)}
+.zd .mgla .krok.on :is(h4,.rach,.wni),.zd .mgla .krok.on b{animation:none}
+.mgla .krok:last-child{border:0}
+.zam>p{max-width:24em;margin:8px 0 24px;font-size:1.25rem;line-height:1.4;font-weight:700;text-wrap:balance}
+.zam .b.b{background:var(--zielen);color:#fff}
+.zam .b.b:focus-visible{outline-color:var(--tusz)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
